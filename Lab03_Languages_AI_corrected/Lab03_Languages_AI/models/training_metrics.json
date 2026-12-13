@@ -1,0 +1,24 @@
+{
+  "source": "Languages_AI_lab02_code_Taktarov_Artemiy_PIN_AI_2516",
+  "notebook_task": "Задание 14 — логистическая регрессия для Titanic",
+  "dataset": "Titanic-Dataset.csv",
+  "rows": 891,
+  "features": [
+    "Age",
+    "Fare",
+    "Sex",
+    "Embarked",
+    "Pclass"
+  ],
+  "target": "Survived",
+  "best_params": {
+    "model__C": 1,
+    "model__penalty": "l2",
+    "model__solver": "lbfgs"
+  },
+  "cv_accuracy": 0.7978134541514824,
+  "test_accuracy": 0.770949720670391,
+  "test_f1": 0.6917293233082706,
+  "sklearn_version": "1.8.0",
+  "joblib_version": "1.5.3"
+}
